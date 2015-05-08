@@ -1,16 +1,8 @@
 # Bancos
 
-## Pessoa Física
-
 Em todos os bancos é cobrada a taxa do IOF para cada transação de câmbio realizada  
 
-**Santander Select**  
-Informações de 23-02-2015  
-Dólar do momento: R$2,8855  
-Cotação do banco: R$2,8295  
-Taxa por transação de fechamento de câmbio: R$60  
-Manutenção: R$78 mensais  
-Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e envia de volta para o gerente (Pode ser digitalizado e enviado por e-mail)  
+## Pessoa Jurídica
 
 **Santander Empresarial**  
 Informações de 08-05-2015  
@@ -19,6 +11,16 @@ Cotação do banco: R$3,01
 Taxa por transação de fechamento de câmbio: R$150  
 Manutenção: R$45 mensais  
 Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e entrega em qualquer agência.
+
+## Pessoa Física
+
+**Santander Select**  
+Informações de 23-02-2015  
+Dólar do momento: R$2,8855  
+Cotação do banco: R$2,8295  
+Taxa por transação de fechamento de câmbio: R$60  
+Manutenção: R$78 mensais  
+Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e envia de volta para o gerente (Pode ser digitalizado e enviado por e-mail)  
 
 **Citi**  
 Informações de 24-03-2015  
