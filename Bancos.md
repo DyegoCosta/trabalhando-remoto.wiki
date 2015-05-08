@@ -12,7 +12,7 @@ Taxa por transação de fechamento de câmbio: R$60
 Manutenção: R$78 mensais  
 Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e envia de volta para o gerente (Pode ser digitalizado e enviado por e-mail)  
 
-**Santander Select**  
+**Santander Empresarial**  
 Informações de 08-05-2015  
 Dólar do momento: R$3,02
 Cotação do banco: R$3,01
