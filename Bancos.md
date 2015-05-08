@@ -14,10 +14,10 @@ Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, 
 
 **Santander Empresarial**  
 Informações de 08-05-2015  
-Dólar do momento: R$3,02
-Cotação do banco: R$3,01
-Taxa por transação de fechamento de câmbio: R$150
-Manutenção: R$45 mensais
+Dólar do momento: R$3,02  
+Cotação do banco: R$3,01  
+Taxa por transação de fechamento de câmbio: R$150  
+Manutenção: R$45 mensais  
 Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e entrega em qualquer agência.
 
 **Citi**  
