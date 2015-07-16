@@ -39,14 +39,15 @@ Limite de cambio: 10 mil USD por mês
 Taxa por transação de fechamento de câmbio: $40 USD  
 Ordens de pagamento abaixo de 3 mil USD são liquidadas automaticamente sem a possibilidade de fechamento manual no melhor momento para o cliente. Transações acima de 3 mil USD só podem ser liquidadas junto a mesa de câmbio, ou seja, precisa ir ao banco e assinar um documento a cada transação  
 
-**Banco do Brasil Estilo**  
-Informações de 23-02-2015  
-Dólar do momento: R$2,87  
-Cotação do banco: R$2,79 (sem possibilidade de negociação)  
+**Banco do Brasil e Banco do Brasil Estilo**  
+Informações de 15-07-2015  
+Dólar do momento: R$3,16  
+Cotação do banco: R$3,07 (sem possibilidade de negociação)  
 3 dias úteis para fechar (não confirmado)  
 Sem taxa por transação  
-Manutenção: R$40 mensais  
-Liquidação via internet banking  
+Manutenção normal: R$9 mensais  
+Manutenção Estilo: R$40 mensais  
+Liquidação via internet banking (não confirmado pelas agencias normais)   
 Aparentemente burocrático para começar a receber as ordens de pagamento. Dependendo de como estiver a documentação do contrato de serviço eles podem não aceitar  
 
 **Itaú Personnalité / Uniclass**  
