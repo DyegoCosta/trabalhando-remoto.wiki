@@ -23,9 +23,9 @@ Manutenção: R$78 mensais
 Fechamento de cambio “manual”. O gerente lhe envia um documento por e-mail, você imprime, assina e envia de volta para o gerente (Pode ser digitalizado e enviado por e-mail)  
 
 **Citi**  
-Informações de 24-03-2015  
-Dólar do momento: R$3,14
-Cotação do banco: R$2,97  
+Informações de 17-12-2015  
+Dólar do momento: R$3,88
+Cotação do banco: R$3,63  
 Manutenção: R$42 mensais
 Sem taxa de fechamento de cambio  
 Sem limite de câmbio  
@@ -51,9 +51,9 @@ Liquidação via internet banking (não confirmado pelas agencias normais)
 Aparentemente burocrático para começar a receber as ordens de pagamento. Dependendo de como estiver a documentação do contrato de serviço eles podem não aceitar  
 
 **Itaú Personnalité / Uniclass**  
-Informações de 17-08-2015  
-Dólar do momento: R$3,46  
-Cotação do banco: R$3,26  
+Informações de 17-12-2015  
+Dólar do momento: R$3,64  
+Cotação do banco: R$3,88  
 Taxa por transação de fechamento de câmbio: R$60  
 Manutenção: R$64  
 Fechamento via internet. Após cada fechamento é necessário o envio de algum documento que comprove a origem da transação (por e-mail)  
